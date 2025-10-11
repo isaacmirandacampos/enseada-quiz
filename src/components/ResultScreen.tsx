@@ -108,10 +108,10 @@ export default function ResultScreen({
     <div className="result-screen relative">
       <img src={info.image} alt={info.titulo} className="arquetipo-image" />
       <button
-        className="bg-transparent absolute right-2 top-2"
+        className="absolute bg-transparent rounded-full right-4 top-4"
         onClick={onRestart}
       >
-        <RestartIcon className="w-10 h-10 text-white" />
+        <RestartIcon className="w-14 h-14 text-black" />
       </button>
     </div>
   );
