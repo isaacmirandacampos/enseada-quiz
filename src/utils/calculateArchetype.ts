@@ -1,4 +1,4 @@
-import { Scores, ArquetipoNome } from '../types';
+import type { Scores, ArquetipoNome } from "../types";
 
 export function calculateWinningArchetype(scores: Scores): ArquetipoNome {
   const entries = Object.entries(scores) as [ArquetipoNome, number][];
@@ -17,7 +17,7 @@ export function initializeScores(): Scores {
     explorador: 0,
     rebelde: 0,
     mago: 0,
-    herói: 0,
+    heroi: 0,
     amante: 0,
     bobo_da_corte: 0,
     homem_comum: 0,
