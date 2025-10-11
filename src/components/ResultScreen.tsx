@@ -105,7 +105,7 @@ export default function ResultScreen({
   const info = arquetiposInfo[arquetipo];
 
   return (
-    <div className="result-screen relative">
+    <div className="w-screen h-screen relative">
       <img src={info.image} alt={info.titulo} className="arquetipo-image" />
       <button
         className="absolute bg-transparent rounded-full right-4 top-4"

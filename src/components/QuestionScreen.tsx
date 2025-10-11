@@ -12,7 +12,7 @@ export default function QuestionScreen({
   onAnswer,
 }: QuestionScreenProps) {
   return (
-    <div className="question-screen relative">
+    <div className="w-screen h-screen relative">
       <img src={pogressBackgroundImage} alt={question.quest} />
       <div className="absolute top-4/12 left-8 w-11/12 bottom-8 flex flex-col">
         <div className="h-16">
