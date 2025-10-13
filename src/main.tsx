@@ -1,15 +1,17 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./index.css";
 import App from "./App.tsx";
 import AppSobrecarga from "./AppSobrecarga.tsx";
 
-// Roteamento simples baseado no pathname
-const pathname = window.location.pathname;
-const AppToRender = pathname === "/sobrecarga" ? AppSobrecarga : App;
-
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <AppToRender />
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<App />} />
+        <Route path="/sobrecarga" element={<AppSobrecarga />} />
+      </Routes>
+    </BrowserRouter>
   </StrictMode>,
 );
