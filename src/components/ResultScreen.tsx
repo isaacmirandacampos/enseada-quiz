@@ -105,19 +105,21 @@ export default function ResultScreen({
   const info = arquetiposInfo[arquetipo];
 
   return (
-    <div className="h-dvh relative max-w-fit overflow-hidden">
-      <img
-        src={info.image}
-        alt={info.titulo}
-        className="h-dvh object-cover md:object-contain"
-      />
-      <button
-        className="bg-white/20 absolute top-4 right-4 backdrop-blur-sm rounded-full p-4 hover:bg-white/30 transition-all"
-        onClick={onRestart}
-        title="Reiniciar Quiz"
-      >
-        <RestartIcon className="portrait:w-14 portrait:h-14 landscape:w-10 landscape:h-10 xl:w-14 xl:h-14 text-white" />
-      </button>
+    <div className="h-dvh flex justify-center overflow-hidden">
+      <div className="relative w-fit  v-screen">
+        <img
+          src={info.image}
+          alt={info.titulo}
+          className="h-full w-full object-cover md:object-contain"
+        />
+        <button
+          className="bg-white/20 absolute top-4 right-4 backdrop-blur-sm rounded-full p-4 hover:bg-white/30 transition-all"
+          onClick={onRestart}
+          title="Reiniciar Quiz"
+        >
+          <RestartIcon className="portrait:w-14 portrait:h-14 landscape:w-10 landscape:h-10 xl:w-14 xl:h-14 text-white" />
+        </button>
+      </div>
     </div>
   );
 }

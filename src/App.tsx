@@ -56,7 +56,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-dvh w-full overflow-hidden">
+    <div className="min-h-dvh w-dvw overflow-hidden">
       {screen === "home" && <HomeScreen onStart={startQuiz} />}
 
       {screen === "quiz" && (
