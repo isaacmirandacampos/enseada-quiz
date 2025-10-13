@@ -109,7 +109,7 @@ export default function ResultScreen({
       <img
         src={info.image}
         alt={info.titulo}
-        className="h-dvh object-contain"
+        className="h-dvh object-cover md:object-contain"
       />
       <button
         className="bg-white/20 absolute top-4 right-4 backdrop-blur-sm rounded-full p-4 hover:bg-white/30 transition-all"
