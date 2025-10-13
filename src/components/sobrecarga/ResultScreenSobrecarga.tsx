@@ -27,13 +27,13 @@ export default function ResultScreenSobrecarga({
 
         <div className="absolute top-[40%] w-full flex flex-col items-center justify-center p-8">
           <div className="text-center max-w-2xl">
-            <div className="portrait:text-xl landscape:text-lg xl:text-2xl text-white mb-8">
+            <div className="portrait:text-xl landscape:text-lg xl:text-2xl text-white">
               <span className="font-bold text-6xl text-white">
                 {totalPoints}
               </span>
             </div>
             <span className="text-1xl sm:text-2xl font-bold">Resultado</span>
-            <p className="text-4xl sm:text-6xl font-bold text-white mb-4">
+            <p className="text-4xl xl:text-4xl font-bold text-white mb-4">
               {info.titulo}
             </p>
             <img
