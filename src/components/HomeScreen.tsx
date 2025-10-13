@@ -5,7 +5,7 @@ interface HomeScreenProps {
 
 export default function HomeScreen({ onStart }: HomeScreenProps) {
   return (
-    <div className="relative h-screen overflow-hidden">
+    <div className="relative h-dvh overflow-hidden">
       <img
         className="w-full h-full object-cover md:object-contain"
         src={initialScreen}

@@ -105,11 +105,11 @@ export default function ResultScreen({
   const info = arquetiposInfo[arquetipo];
 
   return (
-    <div className="h-screen relative max-w-fit overflow-hidden">
+    <div className="h-dvh relative max-w-fit overflow-hidden">
       <img
         src={info.image}
         alt={info.titulo}
-        className="h-screen object-cover md:object-contain"
+        className="h-dvh object-cover md:object-contain"
       />
       <button
         className="absolute bg-transparent rounded-full right-4 top-4 hover:bg-white/20 transition-all p-2"

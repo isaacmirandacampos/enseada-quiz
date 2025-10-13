@@ -12,7 +12,7 @@ export default function QuestionScreen({
   onAnswer,
 }: QuestionScreenProps) {
   return (
-    <div className="relative h-screen overflow-hidden">
+    <div className="relative h-dvh overflow-hidden">
       <img
         src={pogressBackgroundImage}
         alt={question.quest}
