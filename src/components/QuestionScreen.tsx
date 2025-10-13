@@ -12,20 +12,24 @@ export default function QuestionScreen({
   onAnswer,
 }: QuestionScreenProps) {
   return (
-    <div className="w-screen h-screen relative">
-      <img src={pogressBackgroundImage} alt={question.quest} />
-      <div className="absolute top-4/12 left-8 w-11/12 bottom-8 flex flex-col">
-        <div className="h-16">
-          <h3 className="text-2xl mb-2 text-center flex-shrink-0">
+    <div className="relative h-screen overflow-hidden">
+      <img
+        src={pogressBackgroundImage}
+        alt={question.quest}
+        className="w-full h-full object-cover landscape:object-contain"
+      />
+      <div className="absolute top-[33%] left-4 right-4 bottom-8 flex flex-col">
+        <div className="min-h-16">
+          <h3 className="text-xl md:text-2xl text-center font-semibold">
             {question.quest}
           </h3>
         </div>
 
-        <div className="flex flex-col gap-4 p-4 overflow-y-auto flex-1 max-h-120">
+        <div className="flex flex-col gap-3 p-2 xl:p-4 max-h-[calc(100%-15%-4rem)] overflow-y-auto flex-1">
           {question.alternatives.map((alternative, index) => (
             <button
               key={index}
-              className="border-2 border-white rounded-md p-4 transition-all hover:border-[#ffa800] flex-shrink-0 "
+              className="border-2 border-white rounded-md p-4 text-base xl:text-base transition-all hover:border-[#ffa800] hover:bg-[#ffa800]/10 flex-shrink-0 text-left"
               onClick={() => onAnswer(alternative)}
             >
               {alternative.answer}

@@ -5,10 +5,14 @@ interface HomeScreenProps {
 
 export default function HomeScreen({ onStart }: HomeScreenProps) {
   return (
-    <div className="relative">
-      <img className="w-screen h-screen" src={initialScreen} alt="Quiz Logo" />
+    <div className="relative h-screen overflow-hidden">
+      <img
+        className="w-full h-full object-cover md:object-contain"
+        src={initialScreen}
+        alt="Quiz Logo"
+      />
       <button
-        className="absolute top-2/3 right-1/3 bg-transparent rounded-4xl text-4xl border-4 p-4 px-14 font-bold border-white"
+        className="absolute top-2/3 left-2/4 -translate-x-1/2 bg-transparent rounded-4xl border-4 p-4 px-14 font-bold border-white hover:bg-white hover:text-black transition-all"
         onClick={onStart}
       >
         Play

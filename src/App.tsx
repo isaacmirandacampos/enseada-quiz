@@ -56,7 +56,7 @@ function App() {
   };
 
   return (
-    <div className="app">
+    <div className="min-h-screen w-full overflow-hidden portrait:h-screen portrait:overflow-hidden landscape:flex landscape:items-center landscape:justify-center landscape:p-0">
       {screen === "home" && <HomeScreen onStart={startQuiz} />}
 
       {screen === "quiz" && (

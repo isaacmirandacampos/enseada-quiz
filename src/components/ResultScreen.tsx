@@ -105,13 +105,17 @@ export default function ResultScreen({
   const info = arquetiposInfo[arquetipo];
 
   return (
-    <div className="w-screen h-screen relative">
-      <img src={info.image} alt={info.titulo} className="arquetipo-image" />
+    <div className="h-screen relative max-w-fit overflow-hidden">
+      <img
+        src={info.image}
+        alt={info.titulo}
+        className="h-screen object-cover md:object-contain"
+      />
       <button
-        className="absolute bg-transparent rounded-full right-4 top-4"
+        className="absolute bg-transparent rounded-full right-4 top-4 hover:bg-white/20 transition-all p-2"
         onClick={onRestart}
       >
-        <RestartIcon className="w-14 h-14 text-black" />
+        <RestartIcon className="w-14 h-14  text-black" />
       </button>
     </div>
   );
