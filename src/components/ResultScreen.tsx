@@ -112,10 +112,11 @@ export default function ResultScreen({
         className="h-dvh object-cover md:object-contain"
       />
       <button
-        className="absolute bg-transparent rounded-full right-4 top-4 hover:bg-white/20 transition-all p-2"
+        className="bg-white/20 absolute top-4 right-4 backdrop-blur-sm rounded-full p-4 hover:bg-white/30 transition-all"
         onClick={onRestart}
+        title="Reiniciar Quiz"
       >
-        <RestartIcon className="w-14 h-14  text-black" />
+        <RestartIcon className="portrait:w-14 portrait:h-14 landscape:w-10 landscape:h-10 xl:w-14 xl:h-14 text-white" />
       </button>
     </div>
   );
